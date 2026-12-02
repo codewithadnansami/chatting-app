@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Theme applied to the Android Window while the process is starting on Android 12+ (API 31+) -->
+    <style name="LaunchTheme" parent="@android:style/Theme.Light.NoTitleBar">
+        <!-- Show your custom image as the splash icon -->
+        <item name="android:windowSplashScreenAnimatedIcon">@drawable/launch_image</item>
+        <!-- Set the background to white to match your design -->
+        <item name="android:windowSplashScreenBackground">@android:color/white</item>
+
+        <!-- After boot, it will switch to this theme -->
+        <item name="android:windowBackground">@drawable/launch_background</item>
+    </style>
+
+    <style name="NormalTheme" parent="@android:style/Theme.Light.NoTitleBar">
+        <item name="android:windowBackground">?android:colorBackground</item>
+    </style>
+</resources>
